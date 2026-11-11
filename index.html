@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+     <div class="app-container">
+      <div class="header">
+        <h1>Age Calculator</h1>
+        <p>Precise chronological age tracking</p>
+      </div>
+
+      <div class="input-section">
+        <label for="birthday">Date of Birth</label>
+        <input type="date" id="birthday">
+      </div>
+
+      <button onclick="calculateAge()">Calculate Now</button>
+
+      <div id="result" class="result-area">
+        <div class="placeholder-text">Enter details to see results</div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+
+</html>
